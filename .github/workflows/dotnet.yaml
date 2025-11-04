@@ -1,18 +1,25 @@
 name: Build .NET
 
+# https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions
 on:
   push:
     branches:
-      - main
+      - fork/main
     paths:
       - "dotnet/**"
       - ".github/workflows/dotnet.yaml"
       - "install_tooling.sh"
   workflow_call:
+  workflow_dispatch:
+  # In theory we could schedule it to stay up to date with base images
+  # schedule:
+  #   # https://crontab.guru/
+  #   # At minute 0 past hour 6 and 20 on every day-of-week from Monday through Friday.
+  #   - cron: '0 6,20 * * 1-5'
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_REPO: loft-sh/devspace-containers/dotnet
+  IMAGE_REPO: ${{ github.repository }}/dotnet
 
 defaults:
   run:
@@ -25,10 +32,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - tag: 8.0-alpine
-          - tag: 7.0-alpine
-          - tag: 6.0-alpine
-          - tag: 3.1-alpine
+          - tag: 9.0-alpine          
+          # - tag: 8.0-alpine
+          # - tag: 7.0-alpine
+          # - tag: 6.0-alpine
+          # - tag: 3.1-alpine
+    # permissions:
+    #   contents: read
+    #   packages: write
+    #   attestations: write
+    #   id-token: write          
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-qemu-action@v3
