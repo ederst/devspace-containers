@@ -1,0 +1,57 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "devspace@6.3.18": {
+      "last_modified": "2025-10-22T20:59:19Z",
+      "resolved": "github:NixOS/nixpkgs/01b6809f7f9d1183a2b3e081f0a1e6f8f415cb09#devspace",
+      "source": "devbox-search",
+      "version": "6.3.18",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6fs85h310z7ybf5lfvs81nfx2y2cs4dp-devspace-6.3.18",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/6fs85h310z7ybf5lfvs81nfx2y2cs4dp-devspace-6.3.18"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r0141pdybgfa3m4xwm40xzrc7chjxy8y-devspace-6.3.18",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r0141pdybgfa3m4xwm40xzrc7chjxy8y-devspace-6.3.18"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/2f5iaw2vjljbabc7dyirhisdn7x2ymkx-devspace-6.3.18",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/2f5iaw2vjljbabc7dyirhisdn7x2ymkx-devspace-6.3.18"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/0mggcrvjh6zxnpfqvhdp6bp7qa65anng-devspace-6.3.18",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/0mggcrvjh6zxnpfqvhdp6bp7qa65anng-devspace-6.3.18"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2025-10-07T08:41:47Z",
+      "resolved": "github:NixOS/nixpkgs/bce5fe2bb998488d8e7e7856315f90496723793c?lastModified=1759826507&narHash=sha256-vwXL9H5zDHEQA0oFpww2one0%2FhkwnPAjc47LRph6d0I%3D"
+    }
+  }
+}
